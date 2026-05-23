@@ -1,4 +1,4 @@
-name: Python Pydantic Models Test
+name: Python Test
 
 # Запуск тестування при кожному push або pull request у гілки main або master
 on:
@@ -16,7 +16,7 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
-      # 2. Налаштовуємо Python环境
+      # 2. Налаштовуємо Python environment
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
